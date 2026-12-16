@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410">
+<title>ARA 847 — curvas do preset cinema e médias RGB</title>
+<rect width="720" height="410" fill="#14161a"/>
+<text x="70" y="28" font-family="sans-serif" font-size="17" fill="#f0e6d2">Curvas de transferência — preset cinema</text>
+<rect x="70" y="40" width="300" height="300" fill="#1d2026" stroke="#3a3f47"/>
+<line x1="70" y1="340" x2="370" y2="40" stroke="#555" stroke-dasharray="5 5"/>
+<polyline points="70.0,340.0 85.0,340.0 100.0,335.3 115.0,315.3 130.0,295.4 145.0,275.7 160.0,256.0 175.0,236.3 190.0,216.8 205.0,197.3 220.0,177.6 235.0,158.0 250.0,138.4 265.0,118.9 280.0,99.3 295.0,79.8 310.0,60.4 325.0,40.9 340.0,40.0 355.0,40.0 370.0,40.0" fill="none" stroke="#e05252" stroke-width="3"/>
+<polyline points="70.0,340.0 85.0,332.4 100.0,316.3 115.0,300.3 130.0,284.2 145.0,268.2 160.0,252.1 175.0,236.1 190.0,220.0 205.0,203.9 220.0,187.4 235.0,169.6 250.0,151.8 265.0,134.1 280.0,116.3 295.0,98.5 310.0,80.7 325.0,63.0 340.0,45.2 355.0,40.0 370.0,40.0" fill="none" stroke="#52b06a" stroke-width="3"/>
+<polyline points="70.0,340.0 85.0,340.0 100.0,329.1 115.0,313.3 130.0,297.5 145.0,281.6 160.0,265.7 175.0,249.6 190.0,233.5 205.0,217.4 220.0,201.2 235.0,185.0 250.0,168.7 265.0,152.5 280.0,136.2 295.0,119.8 310.0,103.5 325.0,87.1 340.0,70.8 355.0,54.4 370.0,40.0" fill="none" stroke="#5277e0" stroke-width="3"/>
+<text x="460" y="28" font-family="sans-serif" font-size="17" fill="#f0e6d2">Média da cena (antes cinza)</text>
+<rect x="460" y="161.3" width="22" height="178.7" fill="#8a8f98"/>
+<rect x="486" y="152.3" width="22" height="187.7" fill="#e05252"/>
+<text x="484" y="368" text-anchor="middle" font-size="14" fill="#ddd">R</text>
+<rect x="530" y="167.9" width="22" height="172.1" fill="#8a8f98"/>
+<rect x="556" y="159.3" width="22" height="180.7" fill="#52b06a"/>
+<text x="554" y="368" text-anchor="middle" font-size="14" fill="#ddd">G</text>
+<rect x="600" y="193.9" width="22" height="146.1" fill="#8a8f98"/>
+<rect x="626" y="208.5" width="22" height="131.5" fill="#5277e0"/>
+<text x="624" y="368" text-anchor="middle" font-size="14" fill="#ddd">B</text>
+<text x="70" y="392" font-family="sans-serif" font-size="12" fill="#9aa0a8">ARA 847 · Color Grading · determinístico, gerado pelo comando grafico</text>
+</svg>
