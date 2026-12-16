@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Demo, gráfico e exemplo
+        run: |
+          cargo build --release
+          chmod +x bin/ara847
+          ./bin/ara847 demo
+          ./bin/ara847 grade exemplo/grade-demo.json --svg /tmp/antes-depois.svg
+          ./bin/ara847 lut cinema /tmp/cinema.cube
+          ./bin/ara847 grafico /tmp/grafico-847.svg
+          diff assets/grafico.svg /tmp/grafico-847.svg
